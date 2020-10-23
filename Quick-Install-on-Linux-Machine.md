@@ -1,5 +1,3 @@
-## Quick Install on Linux Machine
-
 ### Brief steps:
 
 * Get a domain name. (Like `moonglade.example.com`)
