@@ -3,4 +3,5 @@ Welcome to the Moonglade wiki!
 ## Content
 
 - [FAQ](https://github.com/EdiWang/Moonglade/wiki/FAQ)
-- 
+- [Quick Deploy on Azure with out Docker](https://github.com/EdiWang/Moonglade/wiki/Quick-Deploy-on-Azure-with-out-Docker)
+- [Quick Install on Linux Machine](https://github.com/EdiWang/Moonglade/wiki/Quick-Install-on-Linux-Machine)
