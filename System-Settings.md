@@ -20,3 +20,6 @@ Key | Data Type | Description
 `SystemNavMenus:Categories` | `bool` | Show 'Categories' Menu
 `SystemNavMenus:Tags` | `bool` | Show 'Tags' Menu
 `SystemNavMenus:Archive` | `bool` | Show 'Archive' Menu
+`SiteMap` | `object` | `/sitemap.xml` settings
+`Themes` | `BlogTheme[]` | Blog theme list
+`ManifestIcons` | `ManifestIcon[]` | Icon list
