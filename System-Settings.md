@@ -10,6 +10,9 @@ Key | Data Type | Description
 `Editor` | `string` | `HTML` or `Markdown`
 `EnableAudit` | `bool` | Enable Audit Log or not
 `EnableWebApi` | `bool` | Enable REST API
+`AsideWidgets:TopTags` | `bool` | Display top tags section
+`AsideWidgets:CategoryList` | `bool` | Display category list section
+`AsideWidgets:SubscriptionButtons` | `bool` | Display subscription buttons
 `CacheSlidingExpirationMinutes:Post` | `int` | Time for cached posts to expire
 `CacheSlidingExpirationMinutes:Page` | `int` | Time for cached pages to expire
 `CacheSlidingExpirationMinutes:Image` | `int` | Time for cached image to expire
