@@ -6,4 +6,5 @@ Welcome to the Moonglade wiki!
 - [Quick Deploy on Azure with out Docker](https://github.com/EdiWang/Moonglade/wiki/Quick-Deploy-on-Azure-with-out-Docker)
 - [Quick Install on Linux Machine](https://github.com/EdiWang/Moonglade/wiki/Quick-Install-on-Linux-Machine)
 - [Security Headers (CSP, XSS, etc.)](https://github.com/EdiWang/Moonglade/wiki/Security-Headers-(CSP,-XSS,-etc.))
+- [URL Rewrite](https://github.com/EdiWang/Moonglade/wiki/URL-Rewrite)
 - [System Settings](https://github.com/EdiWang/Moonglade/wiki/System-Settings)
