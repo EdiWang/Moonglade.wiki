@@ -1,0 +1,6 @@
+- Open Search: `/opensearch`
+- OPML: `/opml`
+- RSS: `/rss`
+- ATOM: `/atom`
+- Site Map: `/sitemap.xml`
+- Ping: `/ping`
