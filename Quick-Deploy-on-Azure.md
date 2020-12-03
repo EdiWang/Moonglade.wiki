@@ -3,7 +3,7 @@ If you just want to quickly get it running on Azure without knowing every detail
 ## Parameters
 - `-subscriptionName`: Name of your Azure subscription.
 - `-regionName` (Default `"East Asia"`): Name of the Azure region you want to deploy.
-- `-useLinuxPlanWithDocker` (Default `1`): Set to `1` will use Docker on Linux App Service plan, it will be a ready to run deployment. Set it to `0` will only deploy infrastructure without the application code, and leave the deployment in your control.
+- `-useLinuxPlanWithDocker` (Default `1`): Set to `1` for Docker on Linux App Service Plan, it will be a ready to run deployment. Set it to `0` will for a Windows App Service Plan with code deployment from GitHub.
 - `-createCDN` (Default `0`): Set to `1` to create CDN for image storage, but it needs 10 minutes to propagate.
 
 ## Example
