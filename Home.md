@@ -8,3 +8,4 @@ Welcome to the Moonglade wiki!
 - [Security Headers (CSP, XSS, etc.)](https://github.com/EdiWang/Moonglade/wiki/Security-Headers-(CSP,-XSS,-etc.))
 - [URL Rewrite](https://github.com/EdiWang/Moonglade/wiki/URL-Rewrite)
 - [System Settings](https://github.com/EdiWang/Moonglade/wiki/System-Settings)
+- [Comment Moderator Settings](https://github.com/EdiWang/Moonglade/wiki/Comment-Moderator-Settings)
