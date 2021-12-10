@@ -11,6 +11,8 @@ If you just want to quickly get it running on Azure without knowing every detail
 ./Deployment/AzureQuickDeploy.ps1 -subscriptionName "Microsoft MVP" -regionName "East Asia" -createCDN 1
 ```
 
+Video: https://www.youtube.com/watch?v=M8xqfMR0yGU
+
 ## Example output
 
 ```
