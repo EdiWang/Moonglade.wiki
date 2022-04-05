@@ -6,9 +6,9 @@
 
 ### Get a server
 
-Get a brand new Ubuntu 18.04 server.
+Get a brand new Ubuntu 20.04 server.
 
-  * Server must be Ubuntu 18.04. (20.04 and 16.04 is not supported)
+  * Server must be Ubuntu 20.04. (22.04 is not supported)
   * Server must have a public IP address. (No local VM)
   * Server must have access to the global Internet. (Not Chinese network)
 
