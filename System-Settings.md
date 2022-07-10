@@ -2,8 +2,6 @@
 
 **For production, it is strongly recommended to use Environment Variables over appsetting.json file.**
 
-## `AppSettings` section
-
 Key | Data Type | Description
 --- | --- | ---
 `Editor` | `string` | `HTML` or `Markdown`
