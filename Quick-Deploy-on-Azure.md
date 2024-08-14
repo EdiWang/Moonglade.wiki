@@ -1,6 +1,13 @@
-If you just want to quickly get it running on Azure without knowing every detail. You can have a minimal deployment by executing the quick start deployment script `./Deployment/AzureQuickDeploy.ps1` in PowerShell Core:
+If you want to quickly get Moonglade running on Azure without delving into every detail, you can use the quick deployment script ./Deployment/AzureQuickDeploy.ps1 in PowerShell Core for a minimal setup.
+
+This script will deploy Moonglade with the essential Azure resources, providing a basic starting point:
+
+- An Azure App Service instance with a Linux Plan and Docker container
+- A Storage Account for storing your blog post images
+- A SQL Server for storing your blog data
 
 ## Example
+
 ```powershell
 ./Deployment/AzureQuickDeploy.ps1
 ```
@@ -8,41 +15,24 @@ If you just want to quickly get it running on Azure without knowing every detail
 ## Example output
 
 ```
-Your Moonglade will be deployed to [moongladersg285] in [East Asia] under Azure subscription [Microsoft MVP]. Please confirm before continue.
+Your Moonglade will be deployed to [moongladersg3695] in [West US] under Azure subscription [xxxxxxxxxxxxx]. Please confirm before continuing.
 + Linux App Service Plan with Docker
-+ CDN (10 minutes to propagate)
 Press [ENTER] to continue, [CTRL + C] to cancel:
 
-Selected Azure Subscription:  Microsoft MVP
-Preparing Resource Group
+Selected Azure Subscription:  xxxxxxxxxxxxx
 Creating Resource Group
-
-Preparing App Service Plan
-Creating App Service Plan
-
-Preparing Web App
-Creating Web App
-Using Linux Plan with Docker image from 'ediwang/moonglade', this deployment will be ready to run.
-Web App URL: https://moongladeweb285.azurewebsites.net
-
-Preparing Storage Account
-Creating Storage Account
-Creating storage container
-
-Preparing CDN
-Creating CDN Profile
-Creating CDN Endpoint
-
-Preparing Azure SQL
 Creating SQL Server
+SQL Server Password: **********
 Setting Firewall to Allow Azure Connection
 Creating SQL Database
-SQL Server Password: m#yxy0heN
-
+Creating Storage Account
+Creating storage container
+Creating Web App
+Using Linux Plan with Docker image from 'ediwang/moonglade', this deployment will be ready to run.
+Web App URL: https://*******.azurewebsites.net
 Updating Configuration
 Setting SQL Database Connection String
 Adding Blob Storage Connection String
-Configuring CDN endpoint for Image Storage
-It can take up to 10 minutes for endpoint 'moongladecep285.azureedge.net' settings to propagate.
-Setup is done, you should be able to run Moonglade on 'https://moongladeweb285.azurewebsites.net' now, press [ENTER] to exit.:
+Warming up the container...
+Setup is done, you should be able to run Moonglade on 'https://*******.azurewebsites.net' now, if you get a 502 error, please try restarting Moonglade from Azure App Service blade. Press [ENTER] to exit.:
 ```
