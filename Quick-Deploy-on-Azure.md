@@ -1,16 +1,9 @@
 If you just want to quickly get it running on Azure without knowing every detail. You can have a minimal deployment by executing the quick start deployment script `./Deployment/AzureQuickDeploy.ps1` in PowerShell Core:
 
-## Parameters
-- `-regionName` (Default `"East Asia"`): Name of the Azure region you want to deploy.
-- `-useLinuxPlanWithDocker` (Default `1`): Set to `1` for Docker on Linux App Service Plan, it will be a ready to run deployment. Set it to `0` will for a Windows App Service Plan with code deployment from GitHub.
-- `-createCDN` (Default `0`): Set to `1` to create CDN for image storage, but it needs 10 minutes to propagate.
-
 ## Example
 ```powershell
-./Deployment/AzureQuickDeploy.ps1 -regionName "East Asia" -createCDN 1
+./Deployment/AzureQuickDeploy.ps1
 ```
-
-Video: https://www.youtube.com/watch?v=M8xqfMR0yGU
 
 ## Example output
 
