@@ -15,24 +15,30 @@ irm https://scripts.edi.wang/deploy-moonglade.ps1 | iex
 ## Example output
 
 ```
-Your Moonglade will be deployed to [moongladersg3695] in [West US] under Azure subscription [xxxxxxxxxxxxx]. Please confirm before continuing.
+Your Moonglade will be deployed to [*********] in [West US] under Azure subscription [*********]. Please confirm before continuing.
 + Linux App Service Plan with Docker
 Press [ENTER] to continue, [CTRL + C] to cancel:
 
-Selected Azure Subscription:  xxxxxxxxxxxxx
+Selected Azure Subscription:  *********
 Creating Resource Group
 Creating SQL Server
-SQL Server Password: **********
+SQL Server Password: *********
 Setting Firewall to Allow Azure Connection
 Creating SQL Database
 Creating Storage Account
 Creating storage container
 Creating Web App
-Using Linux Plan with Docker image from 'ediwang/moonglade', this deployment will be ready to run.
-Web App URL: https://*******.azurewebsites.net
+Using Linux Plan with Docker image from 'ediwang/moonglade'.
+Web App URL: https://*********.azurewebsites.net
 Updating Configuration
 Setting SQL Database Connection String
+{
+  "MoongladeDatabase": {
+    "type": "SQLAzure",
+    "value": null
+  }
+}
 Adding Blob Storage Connection String
 Warming up the container...
-Setup is done, you should be able to run Moonglade on 'https://*******.azurewebsites.net' now, if you get a 502 error, please try restarting Moonglade from Azure App Service blade. Press [ENTER] to exit.:
+Setup is done, you should be able to run Moonglade on 'https://*********.azurewebsites.net' now, if you get a 502 error, please try restarting Moonglade from Azure App Service blade. Press [ENTER] to exit.:
 ```
