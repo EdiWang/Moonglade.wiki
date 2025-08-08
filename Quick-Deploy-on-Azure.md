@@ -1,4 +1,4 @@
-If you want to quickly get Moonglade running on Azure without delving into every detail, you can use the quick deployment script ./Deployment/AzureQuickDeploy.ps1 in PowerShell Core for a minimal setup.
+If you want to quickly get Moonglade running on Azure without delving into every detail, you can use the quick deployment script `./Deployment/AzureQuickDeploy.ps1` in PowerShell Core for a minimal setup.
 
 This script will deploy Moonglade with the essential Azure resources, providing a basic starting point:
 
