@@ -9,7 +9,7 @@ This script will deploy Moonglade with the essential Azure resources, providing 
 ## Example
 
 ```powershell
-./Deployment/AzureQuickDeploy.ps1
+irm https://scripts.edi.wang/deploy-moonglade.ps1 | iex
 ```
 
 ## Example output
